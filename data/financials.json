@@ -14876,5 +14876,351 @@
       "roa_period": 11.2933,
       "revenue_yoy": -15.5104
     }
+  },
+  {
+    "year": 2026,
+    "code": "11014",
+    "category": "quarterly",
+    "basis": "CFS",
+    "period": "2026-Q3",
+    "source": "DART API",
+    "rcept_no": "20261116001577",
+    "values": {
+      "revenue": 260284430969,
+      "operating_profit": 152376216409,
+      "net_income": 143467478489,
+      "assets": 751306958628,
+      "liabilities": 197727642309,
+      "equity": 553579316319,
+      "current_assets": 537580742598,
+      "current_liabilities": 194344216876,
+      "cash": 48148252768,
+      "operating_cashflow": 87092609022,
+      "investing_cashflow": -49521547924,
+      "financing_cashflow": -55600155031
+    },
+    "quarter_values": {
+      "revenue": 119791545284,
+      "operating_profit": 78895311587,
+      "net_income": 42134690669
+    },
+    "provenance": {
+      "revenue": [
+        {
+          "account_id": "ifrs-full_Revenue",
+          "account_nm": "매출액",
+          "sj_div": "CIS",
+          "currency": "KRW",
+          "thstrm_amount": "119791545284",
+          "thstrm_add_amount": "260284430969",
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "operating_profit": [
+        {
+          "account_id": "dart_OperatingIncomeLoss",
+          "account_nm": "영업이익",
+          "sj_div": "CIS",
+          "currency": "KRW",
+          "thstrm_amount": "78895311587",
+          "thstrm_add_amount": "152376216409",
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "net_income": [
+        {
+          "account_id": "ifrs-full_ProfitLoss",
+          "account_nm": "연결분기순이익",
+          "sj_div": "CIS",
+          "currency": "KRW",
+          "thstrm_amount": "42134690669",
+          "thstrm_add_amount": "143467478489",
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "assets": [
+        {
+          "account_id": "ifrs-full_Assets",
+          "account_nm": "자산총계",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "751306958628",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "liabilities": [
+        {
+          "account_id": "ifrs-full_Liabilities",
+          "account_nm": "부채총계",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "197727642309",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "equity": [
+        {
+          "account_id": "ifrs-full_Equity",
+          "account_nm": "자본총계",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "553579316319",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "current_assets": [
+        {
+          "account_id": "ifrs-full_CurrentAssets",
+          "account_nm": "유동자산",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "537580742598",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "current_liabilities": [
+        {
+          "account_id": "ifrs-full_CurrentLiabilities",
+          "account_nm": "유동부채",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "194344216876",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "cash": [
+        {
+          "account_id": "ifrs-full_CashAndCashEquivalents",
+          "account_nm": "현금및현금성자산",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "48148252768",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "operating_cashflow": [
+        {
+          "account_id": "ifrs-full_CashFlowsFromUsedInOperatingActivities",
+          "account_nm": "영업활동으로 인한 현금흐름",
+          "sj_div": "CF",
+          "currency": "KRW",
+          "thstrm_amount": "87092609022",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "investing_cashflow": [
+        {
+          "account_id": "ifrs-full_CashFlowsFromUsedInInvestingActivities",
+          "account_nm": "투자활동으로 인한 현금흐름",
+          "sj_div": "CF",
+          "currency": "KRW",
+          "thstrm_amount": "-49521547924",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "financing_cashflow": [
+        {
+          "account_id": "ifrs-full_CashFlowsFromUsedInFinancingActivities",
+          "account_nm": "재무활동으로 인한 현금흐름",
+          "sj_div": "CF",
+          "currency": "KRW",
+          "thstrm_amount": "-55600155031",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ]
+    },
+    "issues": [],
+    "ratios": {
+      "operating_margin": 58.5422,
+      "net_margin": 55.1195,
+      "debt_ratio": 35.718,
+      "current_ratio": 276.6127,
+      "equity_ratio": 73.6822,
+      "roe_period": 28.4651,
+      "roa_period": 19.7879,
+      "revenue_yoy": 71.9728
+    }
+  },
+  {
+    "year": 2026,
+    "code": "11014",
+    "category": "quarterly",
+    "basis": "OFS",
+    "period": "2026-Q3",
+    "source": "DART API",
+    "rcept_no": "20261116001577",
+    "values": {
+      "revenue": 236596731340,
+      "operating_profit": 149783080881,
+      "net_income": 140917479848,
+      "assets": 687488402146,
+      "liabilities": 144186663481,
+      "equity": 543301738665,
+      "current_assets": 516840925024,
+      "current_liabilities": 141045582331,
+      "cash": 41678705252,
+      "operating_cashflow": 88881637327,
+      "investing_cashflow": -54217038753,
+      "financing_cashflow": -55470218674
+    },
+    "quarter_values": {
+      "revenue": 114879740926,
+      "operating_profit": 82865726152,
+      "net_income": 46294554084
+    },
+    "provenance": {
+      "revenue": [
+        {
+          "account_id": "ifrs-full_Revenue",
+          "account_nm": "매출액",
+          "sj_div": "CIS",
+          "currency": "KRW",
+          "thstrm_amount": "114879740926",
+          "thstrm_add_amount": "236596731340",
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "operating_profit": [
+        {
+          "account_id": "dart_OperatingIncomeLoss",
+          "account_nm": "영업이익",
+          "sj_div": "CIS",
+          "currency": "KRW",
+          "thstrm_amount": "82865726152",
+          "thstrm_add_amount": "149783080881",
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "net_income": [
+        {
+          "account_id": "ifrs-full_ProfitLoss",
+          "account_nm": "연결분기순이익",
+          "sj_div": "CIS",
+          "currency": "KRW",
+          "thstrm_amount": "46294554084",
+          "thstrm_add_amount": "140917479848",
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "assets": [
+        {
+          "account_id": "ifrs-full_Assets",
+          "account_nm": "자산총계",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "687488402146",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "liabilities": [
+        {
+          "account_id": "ifrs-full_Liabilities",
+          "account_nm": "부채총계",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "144186663481",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "equity": [
+        {
+          "account_id": "ifrs-full_Equity",
+          "account_nm": "자본총계",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "543301738665",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "current_assets": [
+        {
+          "account_id": "ifrs-full_CurrentAssets",
+          "account_nm": "유동자산",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "516840925024",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "current_liabilities": [
+        {
+          "account_id": "ifrs-full_CurrentLiabilities",
+          "account_nm": "유동부채",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "141045582331",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "cash": [
+        {
+          "account_id": "ifrs-full_CashAndCashEquivalents",
+          "account_nm": "현금및현금성자산",
+          "sj_div": "BS",
+          "currency": "KRW",
+          "thstrm_amount": "41678705252",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "operating_cashflow": [
+        {
+          "account_id": "ifrs-full_CashFlowsFromUsedInOperatingActivities",
+          "account_nm": "영업활동으로 인한 현금흐름",
+          "sj_div": "CF",
+          "currency": "KRW",
+          "thstrm_amount": "88881637327",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "investing_cashflow": [
+        {
+          "account_id": "ifrs-full_CashFlowsFromUsedInInvestingActivities",
+          "account_nm": "투자활동으로 인한 현금흐름",
+          "sj_div": "CF",
+          "currency": "KRW",
+          "thstrm_amount": "-54217038753",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ],
+      "financing_cashflow": [
+        {
+          "account_id": "ifrs-full_CashFlowsFromUsedInFinancingActivities",
+          "account_nm": "재무활동으로 인한 현금흐름",
+          "sj_div": "CF",
+          "currency": "KRW",
+          "thstrm_amount": "-55470218674",
+          "thstrm_add_amount": null,
+          "rcept_no": "20261116001577"
+        }
+      ]
+    },
+    "issues": [],
+    "ratios": {
+      "operating_margin": 63.3073,
+      "net_margin": 59.5602,
+      "debt_ratio": 26.539,
+      "current_ratio": 366.4354,
+      "equity_ratio": 79.027,
+      "roe_period": 28.4543,
+      "roa_period": 21.3845,
+      "revenue_yoy": 67.0055
+    }
   }
 ]
